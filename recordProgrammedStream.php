@@ -37,13 +37,23 @@
                 }
             }
         }
+                
+        // tenta la riconnessione ogni 5 secondi per 5 minuti anziché interrompere la registrazione
+        $netFlags = "-reconnect 1 -reconnect_streamed 1 -reconnect_delay_max 5 -reconnect_max_retries 60";
+
+        // copia il video e ricodifica solo l'audio
+        $codecFlags = "-c:v copy -c:a aac -b:a 192k";
+
+        // scarta singoli pacchetti danneggiati anziché fermare la registrazione
+        $errFlags = "-err_detect ignore_err";
+
         if ($bestIndex != null)
         {
-            $command = "ffmpeg -i \"" . $input . "\" -map 0:" . (string)$bestIndex . " -map 0:a:0 -sn \"" . $output . "\"";
+            $command = "ffmpeg " . $netFlags . " " .$errFlags . " -i \"" . $input . "\" -map 0:" . (string)$bestIndex . " -map 0:a:0 -sn " . $codecFlags . " \"" . $output . "\"";
         }
         else
         {
-            $command = "ffmpeg -i \"" . $input . "\" -map 0:v:0 -map 0:a:0 -sn \"" . $output . "\"";
+            $command = "ffmpeg " . $netFlags . " " .$errFlags . " -i \"" . $input . "\" -map 0:v:0 -map 0:a:0 -sn " . $codecFlags . " \"" . $output . "\"";
         }
         $cmd = "start \"" . substr($input, 0, 72) . "\" cmd.exe @cmd /c " . $command; // con /c quando si ferma la registrazione si chiude anche la console; con /k invece si ferma la registrazione ma la console rimane aperta
         $handle = popen("start /B ". $cmd, "r");

@@ -16,6 +16,6 @@ if "%locale%"=="0410" (
     echo Starting the program...
     echo WARNING: Do not close this window if TeleVedi - Recorder is still running!
 )
-python Registratore.py
+rec_env\Scripts\python.exe Registratore.py
 endlocal
 exit
