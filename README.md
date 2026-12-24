@@ -22,7 +22,7 @@
 - `TeleVediInstaller.py`: Script per installare i componenti indispensabili per il funzionamento del programma
 - `TeleVediUninstaller.py`: Script per disinstallare lo scheduler del programma
 - Script PHP, batch e Python di supporto
-- `ffmpeg.exe`, `ffprobe.exe`, `php.exe`, `yt-dlp.exe`: Eseguibili necessari
+- `ffmpeg.exe`, `ffprobe.exe`, `php.exe`, `yt-dlp.exe`, `deno.exe`: Eseguibili necessari
 - File di configurazione: `.json`, `.txt`
 
 ## 🛠 Requisiti
@@ -90,6 +90,7 @@ Consulta il file `LICENSES-it.txt` per i dettagli sulle licenze dei componenti i
 - L’uso di yt-dlp per scaricare contenuti da internet è responsabilità dell’utente.
 - FFmpeg è distribuito secondo i termini della licenza GPL. Il codice sorgente corrispondente è disponibile su [GitHub FFmpeg](https://github.com/FFmpeg/FFmpeg).
 - PHP è distribuito secondo la PHP License v3.01.
+- Deno è distribuito secondo i termini della licenza MIT.
 
 ## 📢 Disclaimer Legale
 
@@ -134,7 +135,7 @@ Per qualsiasi dubbio sull’uso legale del software, si consiglia di consultare 
 - `TeleVediInstaller.py`: Script to install the required components
 - `TeleVediUninstaller.py`: Script to uninstall the program scheduler
 - PHP, Batch and Python support scripts
-- `ffmpeg.exe`, `ffprobe.exe`, `php.exe`, `yt-dlp.exe`: Required executables
+- `ffmpeg.exe`, `ffprobe.exe`, `php.exe`, `yt-dlp.exe`, `deno.exe`: Required executables
 - Configuration files: `.json`, `.txt`
 
 ## 🛠 Requirements
@@ -201,6 +202,7 @@ Refer to `LICENSES-en.txt` for details about the licenses of the included compon
 - Users are solely responsible for using yt-dlp to download content from the Internet.
 - FFmpeg is distributed under the terms of the GPL license. The corresponding source code is available on [GitHub FFmpeg](https://github.com/FFmpeg/FFmpeg).
 - PHP is distributed under the PHP License v3.01.
+- Deno is distributed under the terms of the MIT License.
 
 ## 📢 Legal Disclaimer
 
@@ -242,7 +244,7 @@ For any doubts regarding the legal use of the software, it is recommended to con
 - `TeleVediInstaller.py`: Skript zur Installation der erforderlichen Komponenten
 - `TeleVediUninstaller.py`: Skript zur Deinstallation des Programmplaners
 - Unterstützungsskripte für PHP, Batch und Python
-- `ffmpeg.exe`, `ffprobe.exe`, `php.exe`, `yt-dlp.exe`: Erforderliche ausführbare Dateien
+- `ffmpeg.exe`, `ffprobe.exe`, `php.exe`, `yt-dlp.exe`, `deno.exe`: Erforderliche ausführbare Dateien
 - Konfigurationsdateien: `.json`, `.txt`
 
 ## 🛠 Anforderungen
@@ -309,6 +311,7 @@ Weitere Informationen zu den Lizenzen der enthaltenen Komponenten finden Sie in 
 - Die Nutzer sind allein verantwortlich für die Verwendung von yt-dlp zum Herunterladen von Inhalten aus dem Internet.
 - FFmpeg wird unter den Bedingungen der GPL-Lizenz vertrieben. Der entsprechende Quellcode ist verfügbar auf [GitHub FFmpeg](https://github.com/FFmpeg/FFmpeg).
 - PHP wird unter der PHP-Lizenz Version 3.01 vertrieben.
+- Deno wird unter den Bedingungen der MIT-Lizenz vertrieben.
 
 ## 📢 Rechtlicher Haftungsausschluss
 

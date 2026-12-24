@@ -17,3 +17,7 @@ Licenze dei componenti inclusi nel pacchetto:
 4. Script Python, batch e PHP personalizzati
    - Licenza: GPL v2+
    - Autrice: Agata Messina
+
+5. Deno
+   - Licenza: MIT
+   - Fonte: https://github.com/denoland/deno

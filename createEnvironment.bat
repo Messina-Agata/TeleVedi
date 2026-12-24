@@ -144,6 +144,25 @@ IF NOT EXIST "ffprobe.exe" (
     )
 )
 
+if exist "%~dp0yt-dlp.exe" (
+    if "%locale%"=="0410" (
+            echo Controllo aggiornamenti per yt-dlp...
+        ) else if "%locale%"=="0407" (
+            echo Suche nach Updates für yt-dlp...
+        ) else (
+            echo Checking for yt-dlp updates...
+        )
+    "%~dp0yt-dlp.exe" -U
+) else (
+    if "%locale%"=="0410" (
+            echo Errore: yt-dlp.exe non trovato nella cartella di installazione.
+        ) else if "%locale%"=="0407" (
+            echo Fehler: yt-dlp.exe wurde im Installationsordner nicht gefunden.
+        ) else (
+            echo Error: yt-dlp.exe not found in the installation folder.
+        )
+)
+
 endlocal
 
 setlocal

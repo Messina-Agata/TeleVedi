@@ -17,3 +17,7 @@ Licenses of the components included in the package:
 4. Custom Python, batch and PHP scripts
    - License: GPL v2+
    - Author: Agata Messina
+
+5. Deno
+  - License: MIT
+  - Source: https://github.com/denoland/deno

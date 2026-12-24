@@ -17,3 +17,7 @@ Lizenzen der im Paket enthaltenen Komponenten:
 4. Eigene Python-, Batch- und PHP-Skripte
    - Lizenz: GPL v2+
    - Autorin: Agata Messina
+
+5. Deno
+   - Lizenz: MIT
+   - Quelle: https://github.com/denoland/deno
